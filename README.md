@@ -84,8 +84,8 @@
   <img src="https://raw.githubusercontent.com/obedjoshua/readme-editor/main/dist/commit-line.svg" alt="30-Day Commit Line Graph" />
 </p>
 
+- **obedjoshua/cykler-caelestia** — Pushed 1 commit(s) _(13h ago)_
 - **obedjoshua/readme-editor** — Created branch _(3h ago)_
-- **obedjoshua/cykler-caelestia** — Pushed 1 commit(s) _(1d ago)_
 - **obedjoshua/cykler-caelestia** — Pushed 1 commit(s) _(1d ago)_
 - **obedjoshua/cykler-caelestia** — Pushed 1 commit(s) _(1d ago)_
 
@@ -96,18 +96,6 @@
 <table>
   <tr>
     <td align="center" width="100">
-      <a href="https://www.credly.com/badges/93bc83fd-1c1b-4967-87c0-a8ffa482bab5/public_url" target="_blank" rel="noopener noreferrer">
-        <img src="https://images.credly.com/images/bd2bba36-66ad-4de2-9d91-e29433e51a16/linkedin_thumb_blob" width="76" height="76" alt="CSS Essentials" />
-      </a>
-    </td>
-    <td>
-      <a href="https://www.credly.com/badges/93bc83fd-1c1b-4967-87c0-a8ffa482bab5/public_url" target="_blank" rel="noopener noreferrer"><b>CSS Essentials</b></a><br>
-      <sub><b>Issuer:</b> Cisco • <b>Earned:</b> Verified Credential</sub><br>
-      <sub>Cisco, in collaboration with JS Institute, verifies that the earner of this badge has successfully completed the CSS Essentials course and achieved student-level credentials. The course covered CSS3 fundamentals, including styling web pages, applying layout techniques, implementing responsive design, and ensuring accessibility and usability. Upon completion, the learner is ready to attempt the WDA™ – Certified Associate Web Developer certification exam, provided by JS Institute.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="100">
       <a href="https://www.credly.com/badges/c6e13614-5d77-4b4a-9aa6-2132b90a2fb4/public_url" target="_blank" rel="noopener noreferrer">
         <img src="https://images.credly.com/images/9180921d-4a13-429e-9357-6f9706a554f0/linkedin_thumb_image.png" width="76" height="76" alt="ISC2 Candidate" />
       </a>
@@ -116,6 +104,18 @@
       <a href="https://www.credly.com/badges/c6e13614-5d77-4b4a-9aa6-2132b90a2fb4/public_url" target="_blank" rel="noopener noreferrer"><b>ISC2 Candidate</b></a><br>
       <sub><b>Issuer:</b> ISC2 • <b>Earned:</b> Verified Credential</sub><br>
       <sub>ISC2 Candidates are individuals pursuing or considering a cybersecurity certification. To become a Candidate, the individual must apply online and provide minimum identifying information, as well as affirm that they will abide by the ISC2 Code of Ethics and Privacy Policy.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <a href="https://www.credly.com/badges/93bc83fd-1c1b-4967-87c0-a8ffa482bab5/public_url" target="_blank" rel="noopener noreferrer">
+        <img src="https://images.credly.com/images/bd2bba36-66ad-4de2-9d91-e29433e51a16/linkedin_thumb_blob" width="76" height="76" alt="CSS Essentials" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.credly.com/badges/93bc83fd-1c1b-4967-87c0-a8ffa482bab5/public_url" target="_blank" rel="noopener noreferrer"><b>CSS Essentials</b></a><br>
+      <sub><b>Issuer:</b> Cisco • <b>Earned:</b> Verified Credential</sub><br>
+      <sub>Cisco, in collaboration with JS Institute, verifies that the earner of this badge has successfully completed the CSS Essentials course and achieved student-level credentials. The course covered CSS3 fundamentals, including styling web pages, applying layout techniques, implementing responsive design, and ensuring accessibility and usability. Upon completion, the learner is ready to attempt the WDA™ – Certified Associate Web Developer certification exam, provided by JS Institute.</sub>
     </td>
   </tr>
 </table>
@@ -133,15 +133,15 @@
     <td align="center">⭐ 0</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/obedjoshua/mppasalubong"><b>mppasalubong</b></a></td>
-    <td>Cakes by Masaganang Pagpapalas official website repository</td>
-    <td align="center">Blade</td>
+    <td><a href="https://github.com/obedjoshua/obedjoshua"><b>obedjoshua</b></a></td>
+    <td>Repository source code & documentation</td>
+    <td align="center">Code</td>
     <td align="center">⭐ 0</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/obedjoshua/motowow"><b>motowow</b></a></td>
-    <td>Group 6's IT225 Project</td>
-    <td align="center">PHP</td>
+    <td><a href="https://github.com/obedjoshua/mppasalubong"><b>mppasalubong</b></a></td>
+    <td>Cakes by Masaganang Pagpapalas official website repository</td>
+    <td align="center">Blade</td>
     <td align="center">⭐ 0</td>
   </tr>
 </table>
