@@ -4,8 +4,6 @@
 
 <a href="https://github.com/obedjoshua">GitHub</a>
 
-Every fish is one of my repositories; the big ones have the most stars.
-
 <img src="assets/keeper.svg" width="100%" alt="veilside: PHP developer. Working on readme-editor right now.">
 
 <p align="center">
