@@ -15,4 +15,4 @@ Every fish is one of my repositories; the big ones have the most stars.
 
 <img src="assets/water.svg" width="100%" alt="Languages: PHP 51%, Blade 23%, CSS 8%, JavaScript 8%, HTML 5%">
 
-<img src="assets/tide.svg" width="100%" alt="295 contributions this year">
+<img src="assets/tide.svg" width="100%" alt="296 contributions this year">

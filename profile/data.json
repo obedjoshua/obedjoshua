@@ -1,8 +1,8 @@
 {
  "followers": 2,
- "repos": 16,
+ "repos": 17,
  "stars": 0,
- "total": 295,
+ "total": 296,
  "days": [
   [
    "2025-12-21",
@@ -1482,7 +1482,7 @@
   ],
   [
    "2026-12-25",
-   0
+   1
   ]
  ],
  "languages": [
@@ -1508,12 +1508,6 @@
   ]
  ],
  "featured": {
-  "mppasalubong": {
-   "description": "Cakes by Masaganang Pagpapalas official website repository",
-   "language": "Blade",
-   "stars": 0,
-   "forks": 0
-  },
   "anaunter.github.io": {
    "description": "",
    "language": "HTML",
@@ -1525,6 +1519,12 @@
    "language": "PHP",
    "stars": 0,
    "forks": 1
+  },
+  "mppasalubong": {
+   "description": "Cakes by Masaganang Pagpapalas official website repository",
+   "language": "Blade",
+   "stars": 0,
+   "forks": 0
   },
   "obedjoshuaportfolio": {
    "description": "",
