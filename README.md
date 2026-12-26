@@ -13,4 +13,4 @@
 
 <img src="assets/water.svg" width="100%" alt="Languages: PHP 51%, Blade 23%, CSS 8%, JavaScript 8%, HTML 5%">
 
-<img src="assets/tide.svg" width="100%" alt="296 contributions this year">
+<img src="assets/tide.svg" width="100%" alt="297 contributions this year">
